@@ -43,6 +43,8 @@ Pneumonia is a serious lung infection that can be life-threatening if not diagno
 3. To run this in Google Colab, you do not need to download the dataset locally. The notebook will download it for you using the Kaggle API.
 4. Run all cells!
 
+To run it on your own computer instead, install TensorFlow, scikit-learn, matplotlib, seaborn and kaggle, put `kaggle.json` in the folder you run from, and run all cells. The model is small (about 2.9M parameters), so a GPU with 4 GB or more is plenty and a CPU works too. On Windows, TensorFlow only uses an NVIDIA GPU through WSL2.
+
 👉 [Open in Google Colab] https://colab.research.google.com/drive/1xgLQGL2UdhDOIyphlVWcS8XfNBZLrcm6#scrollTo=0WEB6MrNjUSI 
 
 ---
